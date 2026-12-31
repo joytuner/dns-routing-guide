@@ -15,6 +15,10 @@ curl -I --connect-timeout 8 https://example.com/
 
 ## 文章索引
 
+- [浏览器打不开内网，但 nslookup 正常？检查安全 DNS](articles/browser-doh-system-dns-disagree.md) — 区分 Firefox 的 DoH 与操作系统解析器，并核对不同网络策略。（技术）
+- [修改 DNS A 记录后仍指向旧 IP？TTL 缓存怎么查](articles/dns-ttl-record-update-stale.md) — 对比权威 DNS 与递归缓存的返回值，理解迁移后旧记录保留的原因。（技术）
+- [DNS 用运营商默认、公共 DNS 还是加密 DNS？选择指南](articles/choose-dns-resolver-privacy-speed.md) — 从兼容性、隐私、企业内网和实测解析时间判断适用解析器。（分享推荐）
+
 - [Windows DNS 缓存异常怎么办？Resolve-DnsName 和 ipconfig 排查](articles/windows-dns-cache-flush-resolve.md) — 区分系统 DNS 缓存、解析服务器和应用缓存，避免盲目反复刷新。
 - [有 IPv6 的网站却打不开？对比 IPv4、IPv6 和 AAAA 记录](articles/ipv6-ipv4-aaaa-curl-diagnosis.md) — 通过 DNS 与 curl 协议族对照定位连接异常，不直接禁用 IPv6。
 
