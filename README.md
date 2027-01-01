@@ -15,6 +15,10 @@ curl -I --connect-timeout 8 https://example.com/
 
 ## 文章索引
 
+- [DNS 返回 NXDOMAIN 和 SERVFAIL 到底有什么区别？](articles/dns-nxdomain-vs-servfail.md) — 读 dig 响应码，判断域名不存在、验证失败或解析服务器故障。（技术）
+- [域名改了 NS 但解析还不对？用 dig +trace 追踪公开委派](articles/dns-trace-authoritative-delegation.md) — 检查公开域名从根、顶级域到权威服务器的委派链。（技术）
+- [改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器](articles/dns-vpn-not-same-layer.md) — 按域名解析、传输路径与隐私边界拆分需求。（分享推荐）
+
 - [浏览器打不开内网，但 nslookup 正常？检查安全 DNS](articles/browser-doh-system-dns-disagree.md) — 区分 Firefox 的 DoH 与操作系统解析器，并核对不同网络策略。（技术）
 - [修改 DNS A 记录后仍指向旧 IP？TTL 缓存怎么查](articles/dns-ttl-record-update-stale.md) — 对比权威 DNS 与递归缓存的返回值，理解迁移后旧记录保留的原因。（技术）
 - [DNS 用运营商默认、公共 DNS 还是加密 DNS？选择指南](articles/choose-dns-resolver-privacy-speed.md) — 从兼容性、隐私、企业内网和实测解析时间判断适用解析器。（分享推荐）
