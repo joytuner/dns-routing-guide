@@ -1,7 +1,7 @@
 title: "DNS 与网络分流指南"
 description: "DNS、IPv4/IPv6、DoH、路由、TUN 和代理分流原理及配置。"
 lang: zh-CN
-url: https://joytuner.github.io
+url: https://docs.joytun.net
 baseurl: /dns-routing-guide
 theme: jekyll-theme-cayman
 show_downloads: false

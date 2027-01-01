@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://www.rfc-editor.org/rfc/rfc1034)
-- [DNS 返回 NXDOMAIN 和 SERVFAIL 到底有什么区别？](https://joytuner.github.io/dns-routing-guide/articles/dns-nxdomain-vs-servfail.html)
+- [DNS 返回 NXDOMAIN 和 SERVFAIL 到底有什么区别？](https://docs.joytun.net/dns-routing-guide/articles/dns-nxdomain-vs-servfail.html)

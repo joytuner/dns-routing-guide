@@ -28,4 +28,4 @@ socks5 模式由 curl 在本地处理目标域名解析；socks5h 把目标域�
 ## 参考与延伸
 
 - [技术文档、官方说明](https://curl.se/docs/manpage.html)
-- [改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器](https://joytuner.github.io/dns-routing-guide/articles/dns-vpn-not-same-layer.html)
+- [改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器](https://docs.joytun.net/dns-routing-guide/articles/dns-vpn-not-same-layer.html)

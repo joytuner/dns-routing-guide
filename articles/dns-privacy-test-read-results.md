@@ -25,4 +25,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [技术文档、官方说明](https://www.rfc-editor.org/rfc/rfc8484)
-- [DNS 用运营商默认、公共 DNS 还是加密 DNS？选择指南](https://joytuner.github.io/dns-routing-guide/articles/choose-dns-resolver-privacy-speed.html)
+- [DNS 用运营商默认、公共 DNS 还是加密 DNS？选择指南](https://docs.joytun.net/dns-routing-guide/articles/choose-dns-resolver-privacy-speed.html)

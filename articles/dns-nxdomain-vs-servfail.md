@@ -29,4 +29,4 @@ dig example.com SOA
 ## 参考与延伸
 
 - [官方文档或技术标准](https://developers.cloudflare.com/dns/dnssec/troubleshooting/)
-- [域名改了 NS 但解析还不对？用 dig +trace 追踪公开委派](https://joytuner.github.io/dns-routing-guide/articles/dns-trace-authoritative-delegation.html)
+- [域名改了 NS 但解析还不对？用 dig +trace 追踪公开委派](https://docs.joytun.net/dns-routing-guide/articles/dns-trace-authoritative-delegation.html)

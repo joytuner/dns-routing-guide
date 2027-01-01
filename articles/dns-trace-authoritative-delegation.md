@@ -30,4 +30,4 @@ dig +trace example.com A
 ## 参考与延伸
 
 - [官方文档或技术标准](https://bind9.readthedocs.io/en/latest/manpages.html)
-- [改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器](https://joytuner.github.io/dns-routing-guide/articles/dns-vpn-not-same-layer.html)
+- [改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器](https://docs.joytun.net/dns-routing-guide/articles/dns-vpn-not-same-layer.html)
