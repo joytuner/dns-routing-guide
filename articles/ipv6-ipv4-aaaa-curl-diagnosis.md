@@ -3,6 +3,7 @@ layout: default
 title: "有 IPv6 的网站却打不开？对比 IPv4、IPv6 和 AAAA 记录"
 description: "通过 DNS 与 curl 协议族对照定位连接异常，不直接禁用 IPv6。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # 有 IPv6 的网站却打不开？对比 IPv4、IPv6 和 AAAA 记录

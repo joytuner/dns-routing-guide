@@ -3,6 +3,7 @@ layout: default
 title: "修改 DNS A 记录后仍指向旧 IP？TTL 缓存怎么查"
 description: "对比权威 DNS 与递归缓存的返回值，理解迁移后旧记录保留的原因。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # 修改 DNS A 记录后仍指向旧 IP？TTL 缓存怎么查

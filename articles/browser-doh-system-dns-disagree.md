@@ -3,6 +3,7 @@ layout: default
 title: "浏览器打不开内网，但 nslookup 正常？检查安全 DNS"
 description: "区分 Firefox 的 DoH 与操作系统解析器，并核对不同网络策略。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # 浏览器打不开内网，但 nslookup 正常？检查安全 DNS

@@ -3,6 +3,7 @@ layout: default
 title: "Windows DNS 缓存异常怎么办？Resolve-DnsName 和 ipconfig 排查"
 description: "区分系统 DNS 缓存、解析服务器和应用缓存，避免盲目反复刷新。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Windows DNS 缓存异常怎么办？Resolve-DnsName 和 ipconfig 排查

@@ -3,6 +3,7 @@ layout: default
 title: "改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器"
 description: "按域名解析、传输路径与隐私边界拆分需求。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器

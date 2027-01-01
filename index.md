@@ -2,6 +2,7 @@
 layout: default
 title: "DNS 与网络分流指南"
 description: "DNS、IPv4/IPv6、DoH、路由、TUN 和代理分流原理及配置。"
+last_modified_at: 2027-01-01
 ---
 
 # DNS 与网络分流指南
@@ -20,6 +21,9 @@ curl -I --connect-timeout 8 https://example.com/
 若 DNS 有响应而 curl 连接超时，下一步检查网络路径，不要直接断定 DNS 出了问题。对 IPv4 和 IPv6 的差异，可在支持它们的网络环境中用 curl -4 与 curl -6 做对照；不支持 IPv6 的环境失败并不意味着配置错误。参考 [curl 官方手册](https://curl.se/docs/manpage.html)。
 
 ## 文章索引
+
+- [SOCKS5 和 SOCKS5H 有什么区别？理解域名在哪一侧解析](articles/socks5-socks5h-dns-resolution.html) — 通过 curl 的本地解析和代理侧解析区别，定位自己授权代理中的 DNS 问题。（经验与推荐）
+- [使用代理或 VPN 后怎么理解 DNS 解析测试报告？](articles/dns-privacy-test-read-results.html) — 区分 DNS 查询路径、浏览器安全 DNS 与网页连接，不把单次检测当成隐私证明。（经验与推荐）
 
 - [DNS 返回 NXDOMAIN 和 SERVFAIL 到底有什么区别？](articles/dns-nxdomain-vs-servfail.html) — 读 dig 响应码，判断域名不存在、验证失败或解析服务器故障。（技术）
 - [域名改了 NS 但解析还不对？用 dig +trace 追踪公开委派](articles/dns-trace-authoritative-delegation.html) — 检查公开域名从根、顶级域到权威服务器的委派链。（技术）

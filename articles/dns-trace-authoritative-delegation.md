@@ -3,6 +3,7 @@ layout: default
 title: "域名改了 NS 但解析还不对？用 dig +trace 追踪公开委派"
 description: "检查公开域名从根、顶级域到权威服务器的委派链。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 域名改了 NS 但解析还不对？用 dig +trace 追踪公开委派

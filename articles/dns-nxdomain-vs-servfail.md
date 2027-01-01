@@ -3,6 +3,7 @@ layout: default
 title: "DNS 返回 NXDOMAIN 和 SERVFAIL 到底有什么区别？"
 description: "读 dig 响应码，判断域名不存在、验证失败或解析服务器故障。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # DNS 返回 NXDOMAIN 和 SERVFAIL 到底有什么区别？

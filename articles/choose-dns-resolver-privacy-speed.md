@@ -3,6 +3,7 @@ layout: default
 title: "DNS 用运营商默认、公共 DNS 还是加密 DNS？选择指南"
 description: "从兼容性、隐私、企业内网和实测解析时间判断适用解析器。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # DNS 用运营商默认、公共 DNS 还是加密 DNS？选择指南

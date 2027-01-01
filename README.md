@@ -15,6 +15,9 @@ curl -I --connect-timeout 8 https://example.com/
 
 ## 文章索引
 
+- [SOCKS5 和 SOCKS5H 有什么区别？理解域名在哪一侧解析](articles/socks5-socks5h-dns-resolution.md) — 通过 curl 的本地解析和代理侧解析区别，定位自己授权代理中的 DNS 问题。（经验与推荐）
+- [使用代理或 VPN 后怎么理解 DNS 解析测试报告？](articles/dns-privacy-test-read-results.md) — 区分 DNS 查询路径、浏览器安全 DNS 与网页连接，不把单次检测当成隐私证明。（经验与推荐）
+
 - [DNS 返回 NXDOMAIN 和 SERVFAIL 到底有什么区别？](articles/dns-nxdomain-vs-servfail.md) — 读 dig 响应码，判断域名不存在、验证失败或解析服务器故障。（技术）
 - [域名改了 NS 但解析还不对？用 dig +trace 追踪公开委派](articles/dns-trace-authoritative-delegation.md) — 检查公开域名从根、顶级域到权威服务器的委派链。（技术）
 - [改 DNS 和使用 VPN 有什么区别？不要把解析器当网络加速器](articles/dns-vpn-not-same-layer.md) — 按域名解析、传输路径与隐私边界拆分需求。（分享推荐）
