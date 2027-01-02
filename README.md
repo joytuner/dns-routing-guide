@@ -15,6 +15,12 @@ curl -I --connect-timeout 8 https://example.com/
 
 ## 文章索引
 
+- [Clash DNS resolve failed: couldn't find ip？从节点域名解析查起](articles/clash-dns-resolve-failed-couldnt-find-ip.md) — 参考 Clash Verge Rev 2.5.10 问题报告，区分 NOERROR 空响应和 DNS 覆写冲突。（技术）
+- [DNS CNAME 指向另一个域名，为什么还没有 IP？](articles/dns-cname-loop-record-chain.md) — 检查 CNAME 链、目标 A/AAAA、NOERROR 与空记录以及域名迁移。（技术）
+- [出门换 Wi-Fi 后手动 DNS 不好用？自动和自定义如何选择](articles/network-dns-auto-manual-on-travel.md) — 按网络管理员规则、门户认证、加密 DNS 和内网解析决定 DNS 设置。（分享推荐）
+- [代理规则模式与全局模式的区别：先弄清哪些应用会走代理](articles/proxy-rule-mode-privacy-boundary.md) — 通过本机配置和合法测试目标核对应用路径，避免把全局模式当成隐私保证。（经验与推荐）
+- [科学上网排错截图别直接发：DNS 日志哪些字段要脱敏？](articles/dns-test-logging-private-domains.md) — 提供 DNS 和客户端日志的最小可公开报告示例，保护私有域名与订阅信息。（经验与推荐）
+
 - [SOCKS5 和 SOCKS5H 有什么区别？理解域名在哪一侧解析](articles/socks5-socks5h-dns-resolution.md) — 通过 curl 的本地解析和代理侧解析区别，定位自己授权代理中的 DNS 问题。（经验与推荐）
 - [使用代理或 VPN 后怎么理解 DNS 解析测试报告？](articles/dns-privacy-test-read-results.md) — 区分 DNS 查询路径、浏览器安全 DNS 与网页连接，不把单次检测当成隐私证明。（经验与推荐）
 
